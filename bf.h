@@ -188,3 +188,5 @@ void SaveDebugSettingsToRegistry(void);
 void LoadDebugSettingsFromRegistry(void);
 
 #endif // BF_H
+
+/* vim: set tabstop=4 softtabstop=4 filetype=c encoding=utf-8 : */
