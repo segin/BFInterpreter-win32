@@ -30,3 +30,4 @@ clean:
 
 .PHONY: all clean
 
+# vim: set tabstop=4 softtabstop=4 filetype=make encoding=utf-8 :

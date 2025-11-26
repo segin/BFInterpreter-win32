@@ -900,3 +900,4 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine
     return (int)msg.wParam;
 }
 
+/* vim: set tabstop=4 softtabstop=4 filetype=c encoding=utf-8 : */
