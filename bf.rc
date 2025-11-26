@@ -122,3 +122,5 @@ BEGIN
     LTEXT          "", IDC_STATIC_ABOUT_TEXT, 7, 7, 206, 50 // Adjusted initial height
     DEFPUSHBUTTON  "OK", IDOK, 85, 70, 50, 14 
 END
+
+/* vim: set tabstop=4 shiftwidth=4 filetype=rc encoding=utf-8: */
